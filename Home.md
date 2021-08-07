@@ -1,1 +1,1 @@
-Welcome to the warehouse [wiki](wiki)!
+Welcome to the warehouse [wiki](../wiki)!
